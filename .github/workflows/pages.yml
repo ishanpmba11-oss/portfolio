@@ -1,4 +1,3 @@
-# GitHub Pages deployment
 name: Deploy portfolio to Pages
 on:
   push:
@@ -20,9 +19,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v4
         with:
           path: .
+      - name: Wait for artifact availability
+        run: sleep 8
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+
