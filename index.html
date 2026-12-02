@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffd801">
+  <meta name="description" content="Ishan Pareek â€” brand, design and production portfolio featuring collaborative work with Remark, Interplay and 10th Floor.">
+  <title>Ishan Pareek â€” Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to work</a>
+  <header class="topbar">
+    <a class="wordmark" href="#intro" aria-label="Ishan Pareek, home"><span>IP</span><strong>Ishan Pareek</strong></a>
+    <nav aria-label="Primary navigation">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <div class="nav-links" id="site-nav">
+        <button class="index-open" type="button">Projects</button>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <noscript><div class="noscript">This portfolio needs JavaScript for slide navigation. <a href="assets/Ishan-Pareek-Credentials.pdf">Open the complete presentation PDF</a>.</div></noscript>
+    <section class="hero" id="intro">
+      <div class="hero-orbit" aria-hidden="true"></div>
+      <p class="eyebrow">Brand, design &amp; production</p>
+      <h1>Ideas made<br><em>visible.</em></h1>
+      <div class="hero-foot">
+        <p>Iâ€™m Ishan Pareek. This portfolio brings together selected collaborative work created with teams at <strong>Remark</strong>, <strong>Interplay</strong> and <strong>10th Floor</strong>.</p>
+        <div class="hero-actions"><a class="round-link" href="#work" aria-label="Explore the portfolio">Explore <span>â†“</span></a><a class="source-link" href="assets/Ishan-Pareek-Credentials.pdf" download>Download source PDF</a></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow">A note on the work</p>
+      <div>
+        <h2>Strategy, stories, systemsâ€”and the people behind them.</h2>
+        <p>The following presentation preserves the original credentials artwork and sequence. Projects shown are collaborative agency and team work; agency credits remain with Remark, Interplay and 10th Floor, as indicated in the source material.</p>
+      </div>
+    </section>
+
+    <section class="deck" id="work" aria-label="Portfolio presentation">
+      <nav class="section-nav" id="section-nav" aria-label="Portfolio sections"></nav>
+      <div class="deck-tools">
+        <span class="deck-kicker">Selected credentials</span>
+        <div><span id="progress-label">01 / 90</span><button class="index-open" type="button">Open project index</button></div>
+      </div>
+      <div id="slides" class="slides"></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">Letâ€™s make something meaningful</p>
+      <h2>Start a<br>conversation.</h2>
+      <div class="contact-grid">
+        <a href="mailto:ishanp.mba11@iimamritsar.ac.in">ishanp.mba11@iimamritsar.ac.in <span>â†—</span></a>
+        <a href="mailto:workmailishan@gmail.com">workmailishan@gmail.com <span>â†—</span></a>
+        <a href="tel:+916355035574">+91 63550 35574 <span>â†—</span></a>
+        <a href="https://www.linkedin.com/in/ishaanpareek/" target="_blank" rel="noreferrer">LinkedIn <span>â†—</span></a>
+      </div>
+      <p class="credit">Portfolio source artwork Â© its respective creators, agencies and clients. Presented here as Ishan Pareekâ€™s credentials archive. <a href="assets/Ishan-Pareek-Credentials.pdf" download>Download original presentation.</a></p>
+    </section>
+  </main>
+
+  <aside class="project-index" aria-hidden="true" aria-label="Project index">
+    <div class="index-head"><span>Project index</span><button class="index-close" aria-label="Close project index">Close</button></div>
+    <div class="index-list" id="index-list"></div>
+    <p class="index-hint">Use â†‘ â†“ or Page Up / Page Down to move through slides. Press I for this index, Esc to close.</p>
+  </aside>
+  <div class="cursor-note" id="cursor-note" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
