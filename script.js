@@ -31,6 +31,9 @@ const links = {
 };
 
 const slides = document.querySelector('#slides');
+const motionReports = [{key:'nov',label:'November 2022'},{key:'dec',label:'December 2022'},{key:'jan',label:'January'}];
+const motionMonths=document.querySelector('#motion-months');
+motionReports.forEach(report=>{const section=document.createElement('section');section.className='motion-month';section.setAttribute('aria-label',`${report.label} report highlights`);const head=document.createElement('div');head.className='motion-month-head';head.innerHTML=`<h3>${report.label}</h3><span>13 selected report pages Â· scroll â†’</span>`;const rail=document.createElement('div');rail.className='motion-rail';for(let page=1;page<=13;page++){const figure=document.createElement('figure');figure.className='motion-page';const img=document.createElement('img');img.src=window.MOTION[`${report.key}-${String(page).padStart(2,'0')}`];img.alt=`Motion Education ${report.label} social media report, page ${page}`;img.loading='lazy';img.decoding='async';const caption=document.createElement('figcaption');caption.textContent=`${report.label} Â· ${String(page).padStart(2,'0')}`;figure.append(img,caption);rail.append(figure)}section.append(head,rail);motionMonths.append(section)});
 for(let page=1; page<=91; page++){
   if(page===91) continue;
   const section=sections.find(s=>page>=s.start&&page<=s.end);
